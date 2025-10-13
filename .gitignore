@@ -1,0 +1,54 @@
+# ==========================
+# 🌐 FRONTEND (React)
+# ==========================
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/.cache/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ==========================
+# ⚙️ BACKEND (Node/Express)
+# ==========================
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/.env.local
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/.cache/
+backend/logs/
+backend/*.log
+
+# ==========================
+# 🧠 IDE / System Files
+# ==========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.DS_Store
+Thumbs.db
+
+# ==========================
+# 🔧 General
+# ==========================
+logs/
+*.log
+.env
+.env.*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
