@@ -1,11 +1,10 @@
 # ==========================
 # 🌐 FRONTEND (React)
 # ==========================
+# FRONTEND IGNORE
 frontend/node_modules/
-frontend/build/
 frontend/dist/
-frontend/.next/
-frontend/.cache/
+frontend/build/
 frontend/.env
 frontend/.env.local
 frontend/.env.development.local
@@ -14,6 +13,7 @@ frontend/.env.test.local
 frontend/npm-debug.log*
 frontend/yarn-debug.log*
 frontend/yarn-error.log*
+
 
 # ==========================
 # ⚙️ BACKEND (Node/Express)
